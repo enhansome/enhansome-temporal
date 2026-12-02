@@ -81,24 +81,24 @@ Temporal is a [durable execution system](https://youtu.be/W0Ygep6iCJY?t=609). It
 
 ## Related awesome lists
 
-* [All lists](https://github.com/sindresorhus/awesome) ⭐ 545,497 | 🐛 102 | 📅 2026-09-02
-* [Microservices](https://github.com/mfornos/awesome-microservices#readme) ⭐ 14,597 | 🐛 31 | 📅 2026-08-20
-* [Distributed systems](https://github.com/madd86/awesome-system-design) ⭐ 12,673 | 🐛 37 | 📅 2026-11-24
+* [All lists](https://github.com/sindresorhus/awesome) ⭐ 546,164 | 🐛 102 | 📅 2026-09-02
+* [Microservices](https://github.com/mfornos/awesome-microservices#readme) ⭐ 14,601 | 🐛 31 | 📅 2026-08-20
+* [Distributed systems](https://github.com/madd86/awesome-system-design) ⭐ 12,674 | 🐛 38 | 📅 2026-11-24
 * [Software architecture](https://github.com/simskij/awesome-software-architecture#readme) ⭐ 2,939 | 🐛 9 | 📅 2026-04-19
 * [Queues](https://github.com/tonyhb/awesome-queues-jobs-and-tasks/) ⭐ 17 | 🐛 2 | 📅 2023-03-22
 * Languages we have SDKs in:
-  * [Python](https://github.com/vinta/awesome-python#readme) ⭐ 338,197 | 🐛 19 | 🌐 Python | 📅 2026-11-28
-  * [Go](https://github.com/avelino/awesome-go#readme) ⭐ 196,930 | 🐛 98 | 🌐 Go | 📅 2026-11-30
-  * [Node](https://github.com/sindresorhus/awesome-nodejs#readme) ⭐ 67,679 | 🐛 24 | 📅 2026-09-02
-  * [Rust](https://github.com/rust-unofficial/awesome-rust#readme) ⭐ 60,952 | 🐛 10 | 🌐 Rust | 📅 2026-11-30
-  * [Java](https://github.com/akullpp/awesome-java#readme) ⭐ 49,679 | 🐛 58 | 📅 2026-09-23
-  * [JavaScript](https://github.com/sorrycc/awesome-javascript#readme) ⭐ 35,033 | 🐛 51 | 📅 2026-11-26
+  * [Python](https://github.com/vinta/awesome-python#readme) ⭐ 338,480 | 🐛 22 | 🌐 Python | 📅 2026-11-28
+  * [Go](https://github.com/avelino/awesome-go#readme) ⭐ 197,130 | 🐛 96 | 🌐 Go | 📅 2026-12-01
+  * [Node](https://github.com/sindresorhus/awesome-nodejs#readme) ⭐ 67,692 | 🐛 24 | 📅 2026-09-02
+  * [Rust](https://github.com/rust-unofficial/awesome-rust#readme) ⭐ 61,000 | 🐛 8 | 🌐 Rust | 📅 2026-12-01
+  * [Java](https://github.com/akullpp/awesome-java#readme) ⭐ 49,685 | 🐛 59 | 📅 2026-09-23
+  * [JavaScript](https://github.com/sorrycc/awesome-javascript#readme) ⭐ 35,034 | 🐛 52 | 📅 2026-11-26
   * [PHP](https://github.com/ziadoz/awesome-php#readme) ⭐ 32,820 | 🐛 95 | 📅 2026-10-30
-  * [.NET](https://github.com/quozd/awesome-dotnet#readme) ⭐ 21,745 | 🐛 239 | 📅 2026-03-26
-  * [Ruby](https://github.com/markets/awesome-ruby#readme) ⭐ 14,191 | 🐛 15 | 📅 2026-11-17
+  * [.NET](https://github.com/quozd/awesome-dotnet#readme) ⭐ 21,748 | 🐛 242 | 📅 2026-03-26
+  * [Ruby](https://github.com/markets/awesome-ruby#readme) ⭐ 14,192 | 🐛 15 | 📅 2026-11-17
 * Databases we support:
-  * [Postgres](https://github.com/dhamaniasad/awesome-postgres#readme) ⭐ 12,198 | 🐛 160 | 📅 2026-11-05
-  * [MySQL](https://github.com/shlomi-noach/awesome-mysql#readme) ⭐ 2,620 | 🐛 37 | 🌐 Python | 📅 2026-11-24
+  * [Postgres](https://github.com/dhamaniasad/awesome-postgres#readme) ⭐ 12,200 | 🐛 162 | 📅 2026-12-01
+  * [MySQL](https://github.com/shlomi-noach/awesome-mysql#readme) ⭐ 2,620 | 🐛 35 | 🌐 Python | 📅 2026-12-01
   * [Cassandra](https://github.com/Anant/awesome-cassandra#readme) ⚠️ Archived
 
 ## Communities
@@ -114,8 +114,8 @@ Temporal is a [durable execution system](https://youtu.be/W0Ygep6iCJY?t=609). It
 
 ## Tools
 
-* [`keploy/keploy`](https://github.com/keploy/keploy) ⭐ 20,048 | 🐛 804 | 🌐 Go | 📅 2026-11-30 - Records real Temporal responses at the wire protocol and replays them as mocks, so CI tests run without a Temporal instance.
-* [`metalbear-co/mirrord`](https://github.com/metalbear-co/mirrord) ⭐ 5,434 | 🐛 89 | 🌐 Rust | 📅 2026-11-30 - Run a Temporal worker on your machine against a shared Kubernetes cluster. The mirrord Operator (paid) splits a task queue with a gRPC proxy and virtual task queues, so each developer's worker gets only the tasks that match its filter on Temporal headers or search attributes.
+* [`keploy/keploy`](https://github.com/keploy/keploy) ⭐ 20,064 | 🐛 825 | 🌐 Go | 📅 2026-12-02 - Records real Temporal responses at the wire protocol and replays them as mocks, so CI tests run without a Temporal instance.
+* [`metalbear-co/mirrord`](https://github.com/metalbear-co/mirrord) ⭐ 5,436 | 🐛 81 | 🌐 Rust | 📅 2026-12-02 - Run a Temporal worker on your machine against a shared Kubernetes cluster. The mirrord Operator (paid) splits a task queue with a gRPC proxy and virtual task queues, so each developer's worker gets only the tasks that match its filter on Temporal headers or search attributes.
 * [`alexandrevilain/temporal-operator`](https://github.com/alexandrevilain/temporal-operator) ⭐ 233 | 🐛 75 | 🌐 Go | 📅 2026-03-29 - Kubernetes operator to deploy and manage Temporal Clusters.
 * [`rross/temporal-cloud-run`](https://github.com/rross/temporal-cloud-run) ⭐ 28 | 🐛 0 | 🌐 TypeScript | 📅 2026-03-19 - Pulumi scripts for creating and configuring a Google Cloud Project and using Cloud Build to deploy a Temporal worker and the Open Telemetry Connector in Cloud Run
 * [`northpowered/temporal-rest-executor`](https://github.com/northpowered/temporal-rest-executor) ⭐ 10 | 🐛 1 | 🌐 Python | 📅 2023-09-28 - Simple REST server (with Swagger UI) to execute any activity/workflow in Temporal namespace. Useful for development and I\&T.
@@ -129,9 +129,9 @@ Temporal is a [durable execution system](https://youtu.be/W0Ygep6iCJY?t=609). It
 
 ## Frameworks
 
-* [iWF](https://github.com/indeedeng/iwf) ⭐ 663 | 🐛 79 | 🌐 Go | 📅 2026-11-20 - DSL workflow framework built on Temporal.
-* [Output](https://github.com/growthxai/output) ⭐ 445 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-30 - AI Agents & Workflows with versioned prompts, evals, tracing, and credentials in one TypeScript framework built on Temporal.
-* [Tenuo](https://github.com/tenuo-ai/tenuo) ⭐ 110 | 🐛 195 | 🌐 Rust | 📅 2026-11-30 - Per-call authorization for Temporal activities. Each Activity is checked against that call's arguments, and authority is traced across delegation chains.
+* [iWF](https://github.com/indeedeng/iwf) ⭐ 664 | 🐛 79 | 🌐 Go | 📅 2026-11-20 - DSL workflow framework built on Temporal.
+* [Output](https://github.com/growthxai/output) ⭐ 445 | 🐛 6 | 🌐 JavaScript | 📅 2026-12-02 - AI Agents & Workflows with versioned prompts, evals, tracing, and credentials in one TypeScript framework built on Temporal.
+* [Tenuo](https://github.com/tenuo-ai/tenuo) ⭐ 110 | 🐛 198 | 🌐 Rust | 📅 2026-12-01 - Per-call authorization for Temporal activities. Each Activity is checked against that call's arguments, and authority is traced across delegation chains.
 * [awaithumans](https://github.com/awaithumans/awaithumans) ⭐ 29 | 🐛 22 | 🌐 Python | 📅 2026-10-20 - HITL primitive for AI agents. One function call (`await_human` / `awaitHuman`) suspends the workflow until a real person reviews via Slack, email, or a built-in dashboard, then resumes with the typed response. The Temporal adapter uses signals to park the workflow while it waits — durable across worker restarts. Python + TypeScript SDKs, Apache 2.0.
 * [Zigflow](https://zigflow.dev) - Declarative workflow framework for Temporal, using YAML and the Open Workflow Specification.
 
@@ -206,19 +206,19 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## Go
 
-* [Go SDK](https://github.com/temporalio/sdk-go) ⭐ 1,005 | 🐛 238 | 🌐 Go | 📅 2026-11-30
+* [Go SDK](https://github.com/temporalio/sdk-go) ⭐ 1,006 | 🐛 236 | 🌐 Go | 📅 2026-12-02
 * [Go SDK docs](https://t.mp/go)
 * [Go SDK API reference](https://t.mp/go-api)
 
 ### Samples
 
-* [`temporalio/samples-go`](https://github.com/temporalio/samples-go) ⭐ 759 | 🐛 66 | 🌐 Go | 📅 2026-11-30
+* [`temporalio/samples-go`](https://github.com/temporalio/samples-go) ⭐ 759 | 🐛 65 | 🌐 Go | 📅 2026-12-01
 * [Benthos PoC](https://github.com/disintegrator/benthos-temporal-poc) ⭐ 8 | 🐛 0 | 🌐 Go | 📅 2023-01-27 - Start a workflow from a Benthos message.
 * [Background Check app](https://learn.temporal.io/examples/go/background-checks/)
 
 ### Libraries
 
-* [agenticenv/agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) ⭐ 68 | 🐛 1 | 🌐 Go | 📅 2026-11-25 - Temporal-first framework for building durable, production-grade AI agents in Go with native tools, MCP, human-in-the-loop approvals, and sub-agent delegation.
+* [agenticenv/agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) ⭐ 69 | 🐛 2 | 🌐 Go | 📅 2026-12-02 - Temporal-first framework for building durable, production-grade AI agents in Go with native tools, MCP, human-in-the-loop approvals, and sub-agent delegation.
 * [`Courtsite/temporal-go-helpers`](https://github.com/Courtsite/temporal-go-helpers) ⭐ 40 | 🐛 1 | 🌐 Go | 📅 2025-12-31 - Collection of helpers: saga, receive Signal with timeout, drain channel.
 * [`hatchet-dev/hatchet-workflows`](https://github.com/hatchet-dev/hatchet-workflows) ⚠️ Archived - YAML DSL workflows.
 * [`vikstrous/tempts`](https://github.com/vikstrous/tempts) ⭐ 21 | 🐛 3 | 🌐 Go | 📅 2026-04-17 - Opinionated and type-safe wrappers for the Go SDK.
@@ -244,13 +244,13 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## TypeScript
 
-* [TypeScript SDK](https://github.com/temporalio/sdk-typescript) ⭐ 955 | 🐛 190 | 🌐 TypeScript | 📅 2026-11-30
+* [TypeScript SDK](https://github.com/temporalio/sdk-typescript) ⭐ 955 | 🐛 191 | 🌐 TypeScript | 📅 2026-12-02
 * [TypeScript SDK docs](https://t.mp/ts)
 * [TypeScript SDK API reference](https://t.mp/ts-api)
 
 ### Samples
 
-* [`temporalio/samples-typescript`](https://github.com/temporalio/samples-typescript) ⭐ 477 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-27
+* [`temporalio/samples-typescript`](https://github.com/temporalio/samples-typescript) ⭐ 477 | 🐛 60 | 🌐 TypeScript | 📅 2026-12-01
 
 ### Libraries
 
@@ -285,7 +285,7 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## Java
 
-* [Java SDK](https://github.com/temporalio/sdk-java) ⭐ 447 | 🐛 265 | 🌐 Java | 📅 2026-11-25
+* [Java SDK](https://github.com/temporalio/sdk-java) ⭐ 447 | 🐛 259 | 🌐 Java | 📅 2026-12-02
 * [Java SDK docs](https://t.mp/java)
 * [Java SDK API reference](https://t.mp/java-api)
 
@@ -309,13 +309,13 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## Python
 
-* [Python SDK](https://github.com/temporalio/sdk-python) ⭐ 1,261 | 🐛 42 | 🌐 Python | 📅 2026-11-30
+* [Python SDK](https://github.com/temporalio/sdk-python) ⭐ 1,261 | 🐛 42 | 🌐 Python | 📅 2026-12-02
 * [Python SDK docs](https://t.mp/py)
 * [Python SDK API reference](https://t.mp/py-api)
 
 ### Samples
 
-* [`temporalio/samples-python`](https://github.com/temporalio/samples-python) ⭐ 382 | 🐛 104 | 🌐 Python | 📅 2026-11-30
+* [`temporalio/samples-python`](https://github.com/temporalio/samples-python) ⭐ 382 | 🐛 109 | 🌐 Python | 📅 2026-12-01
 * [`aybruhm/ai-video-generation-poc-with-temporal`](https://github.com/aybruhm/ai-video-generation-poc-with-temporal) ⭐ 0 | 🐛 2 | 🌐 Python | 📅 2026-05-01 - A proof-of-concept for orchestrating an AI video generation pipeline (AI Provider → S3 → token deduction → DB) using Temporal workflows and activities with FastAPI.
 
 ### Libraries
@@ -333,12 +333,12 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## .NET
 
-* [.NET SDK](https://github.com/temporalio/sdk-dotnet) ⭐ 576 | 🐛 55 | 🌐 C# | 📅 2026-11-30
+* [.NET SDK](https://github.com/temporalio/sdk-dotnet) ⭐ 577 | 🐛 45 | 🌐 C# | 📅 2026-12-02
 * [.NET SDK docs](https://dotnet.temporal.io/)
 
 ### Samples
 
-* [`temporalio/samples-dotnet`](https://github.com/temporalio/samples-dotnet) ⭐ 116 | 🐛 11 | 🌐 C# | 📅 2026-11-25
+* [`temporalio/samples-dotnet`](https://github.com/temporalio/samples-dotnet) ⭐ 117 | 🐛 10 | 🌐 C# | 📅 2026-12-01
 
 ### Libraries
 
@@ -353,17 +353,17 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## PHP
 
-* [PHP SDK](https://github.com/temporalio/sdk-php) ⭐ 416 | 🐛 44 | 🌐 PHP | 📅 2026-11-30
+* [PHP SDK](https://github.com/temporalio/sdk-php) ⭐ 416 | 🐛 40 | 🌐 PHP | 📅 2026-12-02
 * [PHP SDK docs](https://t.mp/php)
 * [PHP SDK API reference](https://php.temporal.io)
 
 ### Samples
 
-* [`temporalio/samples-php`](https://github.com/temporalio/samples-php) ⭐ 123 | 🐛 16 | 🌐 PHP | 📅 2026-11-29
+* [`temporalio/samples-php`](https://github.com/temporalio/samples-php) ⭐ 123 | 🐛 17 | 🌐 PHP | 📅 2026-12-02
 
 ### Libraries
 
-* [RoadRunner](https://github.com/roadrunner-server/roadrunner) ⭐ 8,523 | 🐛 30 | 🌐 Go | 📅 2026-11-29 - PHP application server and process manager.
+* [RoadRunner](https://github.com/roadrunner-server/roadrunner) ⭐ 8,524 | 🐛 29 | 🌐 Go | 📅 2026-12-01 - PHP application server and process manager.
 
 ### Tutorials
 
@@ -380,12 +380,12 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## Ruby
 
-* [Ruby SDK](https://github.com/temporalio/sdk-ruby) ⭐ 209 | 🐛 33 | 🌐 Ruby | 📅 2026-11-26
+* [Ruby SDK](https://github.com/temporalio/sdk-ruby) ⭐ 209 | 🐛 33 | 🌐 Ruby | 📅 2026-12-01
 * [Ruby SDK API reference](https://ruby.temporal.io)
 
 ### Samples
 
-* [`temporalio/samples-ruby`](https://github.com/temporalio/samples-ruby) ⭐ 16 | 🐛 19 | 🌐 Ruby | 📅 2026-11-25
+* [`temporalio/samples-ruby`](https://github.com/temporalio/samples-ruby) ⭐ 16 | 🐛 12 | 🌐 Ruby | 📅 2026-12-02
 
 ### Libraries
 
@@ -395,17 +395,17 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## Rust
 
-* [Rust SDK](https://github.com/temporalio/sdk-rust) ⭐ 557 | 🐛 125 | 🌐 Rust | 📅 2026-11-30 - Currently in Public Preview.
+* [Rust SDK](https://github.com/temporalio/sdk-rust) ⭐ 557 | 🐛 120 | 🌐 Rust | 📅 2026-12-02 - Currently in Public Preview.
 * [`temporalio-sdk` crate](https://crates.io/crates/temporalio-sdk)
 * [Rust SDK API reference](https://docs.rs/temporalio-sdk)
 
 ## Clojure
 
-* [Clojure SDK](https://github.com/manetu/temporal-clojure-sdk) ⭐ 104 | 🐛 3 | 🌐 Clojure | 📅 2026-10-20
+* [Clojure SDK](https://github.com/manetu/temporal-clojure-sdk) ⭐ 105 | 🐛 3 | 🌐 Clojure | 📅 2026-10-20
 
 ## Zig
 
-* [Zig SDK](https://github.com/mikeacjones/temporal-sdk-zig) ⭐ 1 | 🐛 122 | 🌐 Zig | 📅 2026-11-30
+* [Zig SDK](https://github.com/mikeacjones/temporal-sdk-zig) ⭐ 1 | 🐛 128 | 🌐 Zig | 📅 2026-12-02
 
 ## Elixir
 
@@ -430,11 +430,11 @@ Multi-language or language-agnostic samples. (For samples in a specific lang, se
 
 ## Built with Temporal
 
-* [Julep: Modern, Scalable, Resilient AI workflows](https://github.com/julep-ai/julep) ⭐ 6,578 | 🐛 9 | 🌐 Python | 📅 2026-08-06
-* [Workflow Builder](https://github.com/synergycodes/workflowbuilder) ⭐ 454 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-30 - Embeddable, data-driven visual workflow editor SDK for React (Apache 2.0). The execution engine is swappable by design and proven with Temporal, giving you a working end-to-end reference for durable AI orchestration.
+* [Julep: Modern, Scalable, Resilient AI workflows](https://github.com/julep-ai/julep) ⭐ 6,579 | 🐛 9 | 🌐 Python | 📅 2026-08-06
+* [Workflow Builder](https://github.com/synergycodes/workflowbuilder) ⭐ 454 | 🐛 28 | 🌐 TypeScript | 📅 2026-12-02 - Embeddable, data-driven visual workflow editor SDK for React (Apache 2.0). The execution engine is swappable by design and proven with Temporal, giving you a working end-to-end reference for durable AI orchestration.
 * [Open Responses: Self-hosted alternative to OpenAI's Responses API that works with any model](https://github.com/julep-ai/open-responses) ⭐ 239 | 🐛 4 | 🌐 Go | 📅 2025-04-02
 * [Cron Atlas](https://github.com/pmbanugo/cron-atlas) ⭐ 72 | 🐛 4 | 🌐 TypeScript | 📅 2024-04-03 - Hit an HTTP endpoint on a schedule
-* [Aixle Flow](https://github.com/AixleHQ/flow) ⭐ 41 | 🐛 14 | 🌐 Ruby | 📅 2026-11-30 - Self-hosted Kanban board for AI coding agents (Rails, Temporal Ruby SDK, Apache 2.0). Each card starts a Temporal workflow whose steps run Claude Code, Codex, Gemini CLI or other CLI agents in their own containers, with retries, parallel steps and human approval gates.
+* [Aixle Flow](https://github.com/AixleHQ/flow) ⭐ 42 | 🐛 15 | 🌐 Ruby | 📅 2026-12-02 - Self-hosted Kanban board for AI coding agents (Rails, Temporal Ruby SDK, Apache 2.0). Each card starts a Temporal workflow whose steps run Claude Code, Codex, Gemini CLI or other CLI agents in their own containers, with retries, parallel steps and human approval gates.
 * [tenuo-temporal-agent](https://github.com/RajanChavada/tenuo-temporal-agent) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-10-14 - AEO agent that audits a site for AI search visibility, then edits its crawler files and HTML schema via PRs, with each Temporal activity scoped by a Tenuo warrant
 * [Automating Temporal: A Full View of the Netflix Temporal Platform](https://community.temporal.io/t/automating-temporal-a-full-view-of-the-netflix-temporal-platform/13624) by @robzienert
 * [Building a better Mouse Trap – web crawling with Temporal](https://javapro.io/2024/10/03/building-a-better-mouse-trap-web-crawling-with-temporal/) by @spoole167
@@ -451,4 +451,4 @@ We welcome contributions! See [`contributing.md`](contributing.md).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
